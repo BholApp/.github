@@ -1,6 +1,3 @@
-# .github
-Profile
+# BholApp/.github
 
-https://Bhol.app
-
-Download Bhol App
+This repository holds the public profile for the BholApp organization. Edit [profile/README.md](profile/README.md) to change it.
